@@ -97,25 +97,29 @@ I'm an undergraduate MEng (Hons) in Medical Engineering student at Cardiff Unive
 * **Student Academic Representative Of The Year (College of Biomedical and Life Sciences)** - Cardiff University (2026)
 
 ### Experience and Activities
-* **Neuroscience Student Academic Representative** - Cardiff University (2024 - 2026)
+* **Neuroscience Student Academic Representative** - Cardiff University (2024 - Present)
 * **Neuroscience Student Academic Representative (Degree lead)** - Cardiff University (2025 - 2026)
 * **Campaigner for Undergraduate Neuroscience Degree Access in Wales** - Cardiff University (2024 - 2026)
-* **British Neuroscience Association Member** - British Neuroscience Association (2025 - Present)
+* **British Neuroscience Association Member** - British Neuroscience Association (2025 - 2026)
 * **National Undergraduate Neuroanatomy Competition Regional Representative** - NUNC (2025 - 2026)
 * **Cardiff University Student Ambassador and Guide** - Cardiff University (2025 - 2026)
-* **Cardiff University Ornithological Society Member** - Cardiff University (2025 - Present)
-* **Cardiff University Maths Society Member** - Cardiff University (2025 - Present)
-* **Cardiff University Music Society Member** - Cardiff University (2025 - Present)
+* **Cardiff University Ornithological Society Member** - Cardiff University (2025 - 2026)
+* **Cardiff University Maths Society Member** - Cardiff University (2025 - 2026)
+* **Cardiff University Music Society Member** - Cardiff University (2025 - 2026)
 * **Cardiff University Photography Society Member** - Cardiff University (2025 - 2026)
 * **Cardiff University TechSoc Member** - Cardiff University (2024 - 2025)
 * **Cardiff University Neuroscience Society Member** - Cardiff University (2024 - 2025)
+* **Cardiff University Engineering Society Member** - Cardiff University (2026 - Present)
+* **Cardiff University Musicals Society Member** - Cardiff University (2026 - Present)
+* **Cardiff University Expression Dance Society Member** - Cardiff University (2026 - Present)
+
 
 ### 💬 Languages
 * **English** - Native
 * **Welsh** - Intermediate
 * **French** - Intermediate
 * **Japanese** - Beginner
-* **Mandarin Chinese** - Beginner
+* **Korean** - Beginner
 * **Russian** - Beginner
 
 ---
