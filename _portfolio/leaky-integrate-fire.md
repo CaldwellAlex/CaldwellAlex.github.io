@@ -8,7 +8,7 @@ collection: portfolio
 The Leaky Integrate-and-Fire (LIF) model is the "workhorse" of theoretical neuroscience. By ignoring the specific shape of the action potential and focusing on the timing of the "spike," we can simulate thousands of interacting neurons simultaneously.
 
 ### The Physics
-The neuron is modeled as a simple $RC$ circuit where the membrane is a capacitor ($C$) in parallel with a resistor ($R$):
+The neuron is modelled as a simple $RC$ circuit where the membrane is a capacitor ($C$) in parallel with a resistor ($R$):
 
 $$\tau_m \frac{dV}{dt} = -(V - V_{rest}) + R I(t)$$
 
@@ -17,9 +17,10 @@ When $V$ reaches a threshold $V_{th}$, a spike is recorded, and $V$ is reset to 
 
 
 ### Implementation Highlights
-* **Threshold Logic:** Efficient handling of the discontinuous "reset" event in Julia.
-* **Current Injection:** Exploration of how different input currents ($I$) affect the firing frequency (F-I curves).
-* **Scalability:** This implementation serves as the foundational unit for my future work in Spiking Neural Networks (SNNs).
+* **Threshold Logic:** The discontinuous "reset" event is handled directly in Julia, and the time of every spike is recorded.
+* **Current Injection:** A constant 4 nA input is applied from about 20 ms to 80 ms. The neuron fires five regular spikes in response, 11.8 ms apart.
+* **Refractory Period:** After each spike, the neuron ignores its input for 5 ms, which limits how quickly it can fire.
+* **Next Step:** I hope to use this neuron as a building block for future work in Spiking Neural Networks (SNNs).
 
 ## Why it Matters
 In Theoretical Neuroscience, we often care more about the *information* carried by spike timing than the biophysics of the channel. The LIF model is the essential tool for studying neural coding and population dynamics.
@@ -33,7 +34,7 @@ While the Hodgkin-Huxley model is a beautiful masterpiece of biology, the LIF mo
 ---
 <div class="simulation-container">
   <div class="simulation-toolbar">
-    <span class="simulation-title"><i class="fas fa-chart-line"></i> Interactive Pluto.jl Simulation</span>
+    <span class="simulation-title"><i class="fas fa-chart-line"></i> Pluto.jl Notebook</span>
     <div class="simulation-buttons">
       <a href="{{ '/files/Leaky-Integrate-Fire-Model.html' | relative_url }}" target="_blank" rel="noopener noreferrer" class="btn btn--primary">
         <i class="fas fa-up-right-from-square"></i> Open Fullscreen
@@ -48,4 +49,4 @@ While the Hodgkin-Huxley model is a beautiful masterpiece of biology, the LIF mo
 
 ---
 ### 🤝 Let's Connect
-Are you working on neural modeling or systems neuroscience? I am always looking for opportunities to collaborate or contribute to computational research. Feel free to reach out via [LinkedIn](https://www.linkedin.com/in/alexander-c-3a3660388) or [Email](mailto:hello@alexcaldwell.co.uk).
+Are you working on neural modelling or systems neuroscience? I am always looking for opportunities to collaborate or contribute to computational research. Feel free to reach out via [LinkedIn](https://www.linkedin.com/in/alexander-c-3a3660388) or [Email](mailto:hello@alexcaldwell.co.uk).
