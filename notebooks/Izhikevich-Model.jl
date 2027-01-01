@@ -21,7 +21,7 @@ begin
     import Pkg
     Pkg.activate(mktempdir())
     Pkg.add([
-        Pkg.PackageSpec(name="Plots", version="1.38.17"),
+        Pkg.PackageSpec(name="Plots", version="1.41.3"),
         Pkg.PackageSpec(name="PlutoUI", version="0.7.54"),
     ])
     using Plots
