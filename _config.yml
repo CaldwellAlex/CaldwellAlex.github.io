@@ -99,6 +99,7 @@ atom_feed:
   hide: false
   path:
 og_image                 : "/assets/images/profile.jpg" # Social media default site image
+og_image_alt             : "Portrait photograph of Alex Caldwell"
 og_description           : "Alex Caldwell - Personal academic website, research portfolio, and CV." # Social media default site image description
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
@@ -106,6 +107,8 @@ social:
   type                   : # Person or Organization (defaults to Person)
   name                   : # If the user or organization name differs from the site's name
   links: # An array of links to social media profiles
+    - "https://github.com/CaldwellAlex"
+    - "https://www.linkedin.com/in/alexander-c-3a3660388"
 
 
 # Reading Files
@@ -125,6 +128,7 @@ exclude:
   - assets/js/plugins
   - assets/js/vendor
   - CHANGELOG
+  - CONTRIBUTING.md
   - Capfile
   - config
   - Dockerfile
@@ -132,12 +136,24 @@ exclude:
   - Gruntfile.js
   - gulpfile.js
   - LICENSE
+  - Manifest.toml
+  - Project.toml
+  - docker-compose.yaml
+  - images/themes
+  - markdown_generator
+  - notebooks
+  - scripts
+  - talkmap
+  - talkmap.ipynb
+  - talkmap.py
+  - talkmap_out.ipynb
   - local
   - log
   - node_modules
   - package.json*
   - Rakefile
   - README
+  - README.md
   - tmp
   - vendor
 keep_files:
@@ -185,6 +201,11 @@ collections:
 
 # These settings control how pages and collections are included in the site
 defaults:
+  # Exported simulations are shown inside the portfolio pages, so only those are listed
+  - scope:
+      path: "files"
+    values:
+      sitemap: false
   # _posts
   - scope:
       path: ""
