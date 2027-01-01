@@ -19,7 +19,7 @@ I'm an undergraduate MEng (Hons) in Medical Engineering student at Cardiff Unive
         <h4 class="project-card__title">Hodgkin-Huxley Model</h4>
       </div>
       <p class="project-card__desc">
-        Biophysically grounded 4-ODE simulation of giant squid axon action potentials, ion channel kinetics (Na⁺, K⁺), and refractory dynamics.
+        Biophysically grounded simulation of a squid giant axon action potential, with ion channel kinetics (Na⁺, K⁺), synaptic input, and the refractory period.
       </p>
       <div class="project-card__tags">
         <span class="project-card__tag">Julia</span>
@@ -39,7 +39,7 @@ I'm an undergraduate MEng (Hons) in Medical Engineering student at Cardiff Unive
         <h4 class="project-card__title">Izhikevich Neuron Model</h4>
       </div>
       <p class="project-card__desc">
-        Computationally efficient 2D dynamical system reproducing rich biological cortical firing patterns (regular spiking, bursting, chattering).
+        Computationally efficient 2D dynamical system with a library of 20 neuron types, including tonic spiking and bursting.
       </p>
       <div class="project-card__tags">
         <span class="project-card__tag">Julia</span>
