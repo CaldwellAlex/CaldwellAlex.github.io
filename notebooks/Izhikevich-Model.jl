@@ -84,10 +84,10 @@ const izhikevich_types = Dict(
 md"""
 ### Settings
 **Select Neuron Type:**
-$(@bind selected_type Select(sort(collect(keys(izhikevich_types)))))
+$(@bind selected_type Select(sort(collect(keys(izhikevich_types))), default="Tonic Bursting"))
 
 **Input Current (I):**
-Ampltiude: $(@bind I_amp Slider(-20:1:20, default=10, show_value=true))
+Amplitude: $(@bind I_amp Slider(-20:1:20, default=10, show_value=true))
 Start (ms): $(@bind I_start Slider(0:100:1000, default=100, show_value=true))
 Duration (ms): $(@bind I_dur Slider(0:100:1000, default=800, show_value=true))
 """
@@ -108,8 +108,10 @@ begin
     input_current = zeros(n_steps)
 
     # Initial Conditions
-    v[1] = params.c
-    u[1] = params.b * v[1]
+    curr_v = params.c
+    curr_u = params.b * curr_v
+    v[1] = curr_v
+    u[1] = curr_u
 
     # Create Input Pulse
     start_idx = Int(floor(I_start / dt)) + 1
@@ -119,53 +121,8 @@ begin
     end
 
     # Simulation Loop (Hybrid Euler)
-    for i in 1:(n_steps-1)
-        I = input_current[i]
-        v_prev = v[i]
-        u_prev = u[i]
-
-        # Hybrid Euler logic
-        v_half = v_prev + 0.5 * dt * (0.04 * v_prev^2 + 5 * v_prev + 140 - u_prev + I)
-        v_new = v_half + 0.5 * dt * (0.04 * v_half^2 + 5 * v_half + 140 - u_prev + I)
-
-        u_new = u_prev + (params.a * (params.b * v_new - u_prev)) * dt
-
-        if v_new >= 30.0
-            v[i+1] = 30.0
-            v_new = params.c
-            u_new += params.d
-        else
-            v[i+1] = v_new
-        end
-
-        u[i+1] = u_new
-
-        # Reset for next step to handle the reset logic correctly
-        if i < n_steps - 1
-            # We need to set the state for the next iteration based on resets
-            # But here we are just filling history arrays.
-            # The loop structure needs slight adjustment to carry state correctly.
-            # Actually, simpler:
-            v[i+1] = v_new # This might be overwritten if it was a spike? No.
-            # If spike happened:
-            if v[i+1] == 30.0
-                # The 'reset' value is applied for the calculation of step i+2
-                # But we store 30.0 for visualization at step i+1.
-                # The starting value for step i+2 should be params.c
-                # Let's fix the loop to be more standard state-based.
-            end
-        end
-    end
-
-    # Re-writing the loop for clarity and correctness in the reactive context
-    v = zeros(n_steps)
-    u = zeros(n_steps)
-    curr_v = params.c
-    curr_u = params.b * curr_v
-
-    v[1] = curr_v
-    u[1] = curr_u
-
+    # curr_v and curr_u carry the state forwards, so that a spike can be drawn at
+    # its 30 mV peak while the next step starts from the reset value
     for i in 1:(n_steps-1)
         I = input_current[i]
 

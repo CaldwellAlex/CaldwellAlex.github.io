@@ -163,8 +163,8 @@ function main()
     # We use link=:x to ensure they stay locked
     LIF_Plot = plot(p1, p2, layout=(2, 1), size=(800, 600), link=:x, margin=5mm)
 
-    # Display
-    display(LIF_Plot)
+    # Return the plot, so that Pluto shows it as the output of the cell
+    return LIF_Plot
 end
 
 # ╔═╡ 35f1d802-51b6-4bee-9664-9c959e754cd4
