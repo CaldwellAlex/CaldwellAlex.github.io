@@ -1,39 +1,32 @@
 ---
 permalink: /terms/
-title: "Terms and Privacy Policy"
-modified: 2016-06-06
+title: "Privacy Policy"
+description: "How visitor information is handled on Alex Caldwell's personal website."
+modified: 2027-01-01
 ---
 
-{% include base_path %}
-{% include toc %}
+This is a personal website. I don't run adverts, analytics, or comments here, and I don't set any cookies. The sections below explain the small amount of information that is still involved when you visit.
 
-## Privacy Policy
+## Hosting
 
-The privacy of my visitors is extremely important. This Privacy Policy outlines the types of personal information that is received and collected and how it is used.
+This site is hosted on GitHub Pages. GitHub logs and stores visitors' IP addresses for security purposes. I don't have access to those logs. You can read more in [GitHub's guide to GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages) and the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
-First and foremost, I will never share your email address or any other personal information to anyone without your direct consent.
+## Files loaded from jsDelivr
 
-### Log Files
+Some of the code that displays equations, diagrams, and simulations is loaded from a public delivery network called jsDelivr. When your browser requests those files, jsDelivr and its network providers receive your IP address and basic browser details. You can read more in the [jsDelivr Privacy Policy](https://www.jsdelivr.com/terms/privacy-policy).
 
-Like many other websites, this site uses log files to help learn about when, from where, and how often traffic flows to this site. The information in these log files include:
+## Your light or dark mode choice
 
-* Internet Protocol addresses (IP)
-* Types of browser
-* Internet Service Provider (ISP)
-* Date and time stamp
-* Referring and exit pages
-* Number of clicks
+If you use the button in the menu to switch between light and dark mode, your choice is saved in your own browser so that it's remembered next time. It's never sent to me, and you can remove it by clearing this site's data in your browser settings.
 
-All of this information is not linked to anything that is personally identifiable.
+## Getting in touch
 
-### Cookies and Web Beacons
+If you email me, I'll use your address and message only to reply to you, and I won't share them without your consent.
 
-When you visit this site "convenience" cookies are stored on your computer when you submit a comment to help you log in faster to [Disqus](https://disqus.com) the next time you leave a comment.
+## Links to other websites
 
-Third-party advertisers may also place and read cookies on your browser and/or use web beacons to collect information. This site has no access or control over these cookies. You should review the respective privacy policies on any and all third-party ad servers for more information regarding their practices and how to opt-out.
+This site links to others, such as LinkedIn and GitHub, which have their own privacy policies.
 
-If you wish to disable cookies, you may do so through your web browser options. Instructions for doing so can be found on the specific web browsers' websites.
+## Questions
 
-#### Google Analytics
-
-Google Analytics is a web analytics tool I use to help understand how visitors engage with this website. It reports website trends using cookies and web beacons without identifying individual visitors. You can read [Google Analytics Privacy Policy](https://www.google.com/analytics/learn/privacy.html).
+If you have any questions about this policy, please email me at [hello@alexcaldwell.co.uk](mailto:hello@alexcaldwell.co.uk).

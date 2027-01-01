@@ -147,8 +147,10 @@ html[data-theme="dark"] .project-card__action {
     max-width: 100% !important;
   }
 
-  .page {
+  .page,
+  .archive {
     width: 100% !important;
+    margin: 0 !important;
     padding: 0 !important;
     float: none !important;
   }
