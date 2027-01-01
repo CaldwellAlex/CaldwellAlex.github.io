@@ -1,13 +1,13 @@
 # Computational Neuroscience Models (Julia)
 
-This directory contains Julia implementations of fundamental neuron models. These notebooks are reactive (built with Pluto.jl) and are automatically exported to the website's portfolio.
+This directory contains Julia implementations of fundamental neuron models. The notebooks are built with Pluto.jl. When a change to a notebook reaches the `master` branch, GitHub Actions exports it to `files/`, where the portfolio pages load it.
 
 ### Models Included:
-1. **Hodgkin-Huxley:** Conductance-based model of the squid giant axon.
-2. **Izhikevich:** A phenomenological model capable of reproducing 20+ cortical firing patterns.
+1. **Hodgkin-Huxley:** Conductance-based model of the squid giant axon, driven by synaptic input.
+2. **Izhikevich:** A phenomenological model with parameter sets for 20 neuron types.
 3. **Leaky Integrate-and-Fire:** The standard abstraction for large-scale simulations.
 
 ### How to Run Locally:
-1. Open Julia in this directory.
-2. Run `import Pkg; Pkg.activate("."); Pkg.instantiate()` to install exact dependencies.
-3. Run `import Pluto; Pluto.run()` and open the `.jl` files.
+1. Open Julia and run `import Pkg; Pkg.add("Pluto")` to install Pluto.
+2. Run `import Pluto; Pluto.run()`, and open one of the `.jl` files.
+3. Wait for the notebook to load. The first run takes a few minutes, because the packages it needs are installed automatically.

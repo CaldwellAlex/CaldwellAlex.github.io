@@ -1,18 +1,25 @@
 name: Export Pluto Notebooks
+
+# Runs each notebook and saves the result in files/, where the portfolio pages load it.
 on:
   push:
     branches: [master]
     paths:
-      - 'notebooks/**'
-      - 'Project.toml'
-      - 'Manifest.toml'
+      - 'notebooks/*.jl'
   workflow_dispatch:
 
+# Only one export runs at a time, so that two runs can't overwrite each other.
+concurrency:
+  group: export-pluto
+  cancel-in-progress: false
+
 jobs:
-  build:
+  export:
     runs-on: ubuntu-latest
+    timeout-minutes: 90
     permissions:
-      contents: write
+      contents: write # to save the exported pages
+      pages: write # to ask GitHub Pages to publish them
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -20,21 +27,29 @@ jobs:
       - name: Install Julia
         uses: julia-actions/setup-julia@v2
         with:
-          version: '1.10'
+          version: '1.12' # the version the notebooks were saved with
 
-      - name: Export Notebooks
+      - name: Cache Julia packages
+        uses: julia-actions/cache@v2
+
+      - name: Export notebooks
+        env:
+          GKSwstype: nul # draw the graphs without needing a screen
+        run: julia --startup-file=no scripts/export_notebooks.jl
+
+      - name: Save and publish the exported pages
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          # 1. Create the destination folder
-          mkdir -p assets/notebooks-html
-          # 2. Install PlutoSliderServer in the global env
-          julia -e 'using Pkg; Pkg.add("PlutoSliderServer")'
-          # 3. Export everything in /notebooks to assets/notebooks-html
-          julia -e 'using PlutoSliderServer; export_directory("./notebooks", "assets/notebooks-html")'
-      
-      - name: Commit and Push HTML
-        run: |
-          git config --global user.name "GitHub Action"
-          git config --global user.email "action@github.com"
-          git add assets/notebooks-html/*.html
-          git commit -m "Auto-update Pluto HTML exports" || exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add files
+          if git diff --cached --quiet; then
+            echo "The exported pages haven't changed."
+            exit 0
+          fi
+          git commit -m "Update exported Pluto notebooks"
+          git pull --rebase --autostash
           git push
+          # GitHub Pages doesn't rebuild after a push from a workflow, so ask it to.
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"

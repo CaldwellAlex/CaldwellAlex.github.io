@@ -39,10 +39,10 @@ end
 βm(V) = 4.0 * exp(-(V + 65.0) / 18.0) # Na⁺ deactivation
 
 # ╔═╡ 7b469332-cba9-40fe-bf9c-1237f2e5e9b9
-αh(V) = 0.07 * exp(-(V + 65.0) / 20.0) # Na⁺ inactivation
+αh(V) = 0.07 * exp(-(V + 65.0) / 20.0) # Na⁺ recovery from inactivation (de-inactivation)
 
 # ╔═╡ 64ee5c2e-5533-4047-8af3-e89d90d20bbe
-βh(V) = 1.0 / (1.0 + exp(-(V + 35.0) / 10.0)) # Na⁺ deinactivation
+βh(V) = 1.0 / (1.0 + exp(-(V + 35.0) / 10.0)) # Na⁺ inactivation
 
 # ╔═╡ 7b46df5e-def7-4381-8b93-1af8161d9b1e
 # 3. The Integrated System
