@@ -22,6 +22,9 @@ When $V$ reaches a threshold $V_{th}$, a spike is recorded, and $V$ is reset to 
 * **Refractory Period:** After each spike, the neuron ignores its input for 5 ms, which limits how quickly it can fire.
 * **Next Step:** I hope to use this neuron as a building block for future work in Spiking Neural Networks (SNNs).
 
+### What I Notice in the Graph
+When I look at the graph, I notice consistent tonic firing followed by deliberate absolute refractory periods. I also notice a small bump at the end that doesn't reach threshold to spike, as there wasn't enough time to integrate the current.
+
 ## Why it Matters
 In Theoretical Neuroscience, we often care more about the *information* carried by spike timing than the biophysics of the channel. The LIF model is the essential tool for studying neural coding and population dynamics.
 
