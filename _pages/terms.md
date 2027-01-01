@@ -15,6 +15,10 @@ This site is hosted on GitHub Pages. GitHub logs and stores visitors' IP address
 
 Some of the code that displays equations, diagrams, and simulations is loaded from a public delivery network called jsDelivr. When your browser requests those files, jsDelivr and its network providers receive your IP address and basic browser details. You can read more in the [jsDelivr Privacy Policy](https://www.jsdelivr.com/terms/privacy-policy).
 
+## The notebooks on my model pages
+
+My neuron models are shown using Pluto, a free tool made by other developers. When a notebook opens, Pluto sends its makers a small visit count, which includes the Pluto version and your screen size. As with any web request, their server also receives your IP address and basic browser details. I don't receive any of this information. You can read more about the tool on the [Pluto website](https://plutojl.org/).
+
 ## Your light or dark mode choice
 
 If you use the button in the menu to switch between light and dark mode, your choice is saved in your own browser so that it's remembered next time. It's never sent to me, and you can remove it by clearing this site's data in your browser settings.

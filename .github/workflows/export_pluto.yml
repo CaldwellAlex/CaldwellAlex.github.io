@@ -33,6 +33,8 @@ jobs:
         uses: julia-actions/cache@v2
 
       - name: Export notebooks
+        env:
+          GKSwstype: nul # draw the graphs without needing a screen
         run: julia --startup-file=no scripts/export_notebooks.jl
 
       - name: Save and publish the exported pages
@@ -47,7 +49,7 @@ jobs:
             exit 0
           fi
           git commit -m "Update exported Pluto notebooks"
-          git pull --rebase
+          git pull --rebase --autostash
           git push
           # GitHub Pages doesn't rebuild after a push from a workflow, so ask it to.
           gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
