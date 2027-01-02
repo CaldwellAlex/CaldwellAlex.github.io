@@ -16,8 +16,17 @@ const WEBSITE_DIR = "files"
 notebooks = filter(endswith(".jl"), readdir(NOTEBOOK_DIR))
 isempty(notebooks) && error("No notebooks found in $(NOTEBOOK_DIR)/")
 
-"""Count the cells in an exported notebook that stopped with an error."""
-count_errors(state) = count(cell -> cell["errored"], values(state["cell_results"]))
+"""
+Check whether a cell went wrong. A cell can run successfully but fail when its result is
+displayed, such as when a graph can't be drawn. Pluto then shows an error message as the
+cell's output without marking the cell as errored, so both are checked.
+"""
+has_error(cell) =
+    cell["errored"] ||
+    string(cell["output"]["mime"]) == "application/vnd.pluto.stacktrace+object"
+
+"""Count the cells in an exported notebook that went wrong."""
+count_errors(state) = count(has_error, values(state["cell_results"]))
 
 # Export to a temporary folder first, so that a problem can't affect the website
 output_dir = mktempdir()

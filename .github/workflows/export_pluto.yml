@@ -52,4 +52,6 @@ jobs:
           git pull --rebase --autostash
           git push
           # GitHub Pages doesn't rebuild after a push from a workflow, so ask it to.
-          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
+          if [ "$GITHUB_REF_NAME" = "master" ]; then
+            gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
+          fi
