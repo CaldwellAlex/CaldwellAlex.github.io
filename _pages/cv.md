@@ -37,7 +37,7 @@ Experience
     * Neuroscience Student Academic Representative - Cardiff University (2024 - 2026)
     * Neuroscience Student Academic Representative (Degree lead) - Cardiff University (2025 - 2026)
     * Campaigner for Undergraduate Neuroscience Degree Access in Wales - Cardiff University (2024 - Present)
-    * National Undergraduate Neuro anatomy Competition Regional Representative - NUNC (2025 - 2026)
+    * National Undergraduate Neuroanatomy Competition Regional Representative - NUNC (2025 - 2026)
     * Cardiff University Student Ambassador and Guide - Cardiff University (2025 - Present)
 * **Work**
     * Retail Associate - TK Maxx (2021 - 2022)

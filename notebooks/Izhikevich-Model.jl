@@ -52,7 +52,7 @@ md"""
 # Izhikevich Neuron Model Explorer
 Explore the 20 neuron types defined by Eugene Izhikevich (2004). Select a type from the dropdown to see its characteristic firing pattern.
 
-**Note:** Some behaviors (like *Rebound Spike*) require negative input currents. Adjust the input slider accordingly!
+**Note:** Some behaviours (like *Rebound Spike*) require negative input currents. Adjust the input slider accordingly!
 """
 
 # ╔═╡ 8958f1c2-e864-4f91-b16e-3b550e8ea985

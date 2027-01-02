@@ -2,7 +2,7 @@
 permalink: /terms/
 title: "Privacy Policy"
 description: "How visitor information is handled on Alex Caldwell's personal website."
-modified: 2027-01-01
+modified: 2027-01-02
 ---
 
 This is a personal website. I don't run adverts, analytics, or comments here, and I don't set any cookies. The sections below explain the small amount of information that is still involved when you visit.
@@ -13,7 +13,7 @@ This site is hosted on GitHub Pages. GitHub logs and stores visitors' IP address
 
 ## Files loaded from jsDelivr
 
-Some of the code that displays equations, diagrams, and simulations is loaded from a public delivery network called jsDelivr. When your browser requests those files, jsDelivr and its network providers receive your IP address and basic browser details. You can read more in the [jsDelivr Privacy Policy](https://www.jsdelivr.com/terms/privacy-policy).
+Some of the code that displays equations and simulations is loaded from a public delivery network called jsDelivr. When your browser requests those files, jsDelivr and its network providers receive your IP address and basic browser details. You can read more in the [jsDelivr Privacy Policy](https://www.jsdelivr.com/terms/privacy-policy).
 
 ## The notebooks on my model pages
 
