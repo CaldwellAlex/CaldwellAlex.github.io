@@ -13,4 +13,4 @@ This site features simulations of fundamental computational neuroscience models:
 * **Tools:** Pluto.jl, GitHub Actions (for automated HTML export), Jekyll (Website engine).
 
 ---
-*For the live version, visit: [https://caldwellalex.github.io](https://caldwellalex.github.io)*
+*For the live version, visit: [https://alexcaldwell.co.uk](https://alexcaldwell.co.uk)*
